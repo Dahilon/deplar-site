@@ -133,6 +133,7 @@ footer nav a:hover { color: #fff; }
   .screen-tags { display: none; }
   footer { flex-direction: column; align-items: flex-start; }
   .cta .launch, .cta .book { flex: 1; justify-content: center; padding: 18px 12px; font-size: 15px; }
+  .close-cta .cta .launch, .close-cta .cta .book { flex: 1 1 100%; box-sizing: border-box; }
 }
 @media (prefers-reduced-motion: reduce) {
   .up, .beat, .steps-pics img, .product img { transition: none; }
