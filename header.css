@@ -31,7 +31,7 @@ footer.site-footer{display:block;position:relative;z-index:6;background:#000;col
 .site-footer .sf-cols a:hover{opacity:.6;color:#fff}
 .site-footer .sf-mark{display:flex;align-items:center;gap:.14em;margin-top:clamp(56px,8vw,128px);font:700 clamp(4.4rem,19.6vw,23rem)/.8 "Helvetica Neue",Helvetica,Arial,sans-serif;letter-spacing:-.055em;text-transform:uppercase;white-space:nowrap}
 /* the big logo and name fade into the black from about halfway down */
-.site-footer .sf-mark{-webkit-mask-image:linear-gradient(#000 30%,transparent 95%);mask-image:linear-gradient(#000 30%,transparent 95%)}
+.site-footer .sf-mark{padding-right:24px;margin-right:-24px;-webkit-mask-image:linear-gradient(#000 30%,transparent 95%);mask-image:linear-gradient(#000 30%,transparent 95%)}
 .site-footer .sf-mark img{display:block;height:.74em;width:auto;flex:none}
 .site-footer .sf-base{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-top:clamp(36px,4.4vw,72px);font:400 12px/1.4 ui-monospace,"SF Mono",Menlo,Consolas,monospace;letter-spacing:.08em;text-transform:uppercase;color:#ffffff75}
 @media(max-width:700px){.site-footer .sf-cols{grid-template-columns:1fr 1fr;gap:32px 24px}.site-footer .sf-cols .sf-end{justify-self:start}}
