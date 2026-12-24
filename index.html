@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#090b0d">
+  <meta name="description" content="Deplar Industries is a defense technology company founded in Ethiopia. We build MarbleOS and Sentry Tower: AI, autonomy and sensor systems to defend Africa.">
+  <title>Deplar Industries — Defending Africa</title>
+  <link rel="icon" href="mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="site.css">
+  <link rel="stylesheet" href="header.css">
+  <script src="terrain.js" defer></script>
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#sentry">Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="#sentry" aria-label="Deplar home"><img src="mark.svg" width="40" height="37" alt=""><span>DEPLAR</span></a>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="sentry-tower.html">Sentry Tower</a>
+    <a href="marbleos.html">MarbleOS</a>
+      <a href="company.html">Company</a>
+    </nav>
+    <a class="meeting-link" href="mailto:contact@deplarindustries.com">Book a meeting</a>
+  </header>
+  <main>
+    <section id="sentry" tabindex="-1" aria-labelledby="product">
+      <canvas id="ambient" width="256" height="144" aria-hidden="true"></canvas>
+      <div class="vista">
+        <picture>
+          <source media="(max-width: 760px)" srcset="media/ridge-mobile.webp">
+          <img src="media/ridge-wide.webp" alt="Sentry Tower on a ridge at dusk." width="1920" height="1080" fetchpriority="high">
+        </picture>
+        <video id="ridge" muted playsinline preload="none" aria-hidden="true" tabindex="-1"></video>
+      </div>
+      <div class="hero-copy">
+        <h1 id="product">Defending <span>Africa</span></h1>
+        <p class="intro">Advanced defense technology, built in Africa.</p>
+      </div>
+    </section>
+
+    <section class="mission" aria-labelledby="mission-title">
+      <p class="tag">Mission</p>
+      <h2 id="mission-title">Autonomy for a continent.</h2>
+      <p class="big">Deplar builds AI, autonomy and sensor systems to defend Africa’s people, industry and infrastructure. Software first, built for the field, engineered in Ethiopia.</p>
+    </section>
+
+    <section class="lineup" aria-labelledby="lineup-title">
+      <div class="lineup-bar"><h2 id="lineup-title">Our technology</h2><span>02 systems</span></div>
+      <div class="lineup-grid">
+        <a class="unit blue" href="marbleos.html">
+          <div class="assets" aria-hidden="true">
+            <div class="a-bar"><span>MarbleOS</span><span>Assets</span><span class="a-live"><i></i>2 online</span></div>
+            <div class="a-body">
+              <ul>
+                <li><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 4v30M13 9h14M13 9v4M27 9v4M12 20h16M20 26 9 36M20 26l11 10M6 36h28"/></svg><p><b>Tower 1</b>Sentry Tower</p><em>Watching</em></li>
+                <li><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 4v30M13 9h14M13 9v4M27 9v4M12 20h16M20 26 9 36M20 26l11 10M6 36h28"/></svg><p><b>Tower 2</b>Sentry Tower</p><em>Watching</em></li>
+              </ul>
+              <svg class="a-map" viewBox="0 0 200 170" preserveAspectRatio="xMidYMid meet">
+                <path class="site" d="M24 30h150v112H24zM24 92h150M44 46h46v32H44zM112 104h40v26h-40z"/>
+                <path class="cone" d="M62 112 20 78A52 52 0 0 1 96 66zM150 58l-52 14a52 52 0 0 0 30 40z"/>
+                <rect class="t" x="58" y="108" width="8" height="8"/><rect class="t" x="146" y="54" width="8" height="8"/>
+                <text x="70" y="126">T1</text><text x="158" y="52">T2</text>
+              </svg>
+            </div>
+          </div>
+          <span class="num">01</span>
+          <div class="in"><p class="tag">Autonomy software [AI platform]</p><h3>MarbleOS</h3><p class="say">The AI behind every Deplar system. One mind for every sensor and asset.</p><span class="go">Explore MarbleOS <b aria-hidden="true">→</b></span></div>
+        </a>
+        <a class="unit" href="sentry-tower.html">
+          <img src="media/tower-wide.webp" alt="" width="2880" height="1800" loading="lazy">
+          <span class="num">02</span>
+          <div class="in"><p class="tag">Persistent watch [Sensor]</p><h3>Sentry Tower</h3><p class="say">An autonomous sensor tower that runs on the sun and deploys in hours.</p><span class="go">Explore Sentry Tower <b aria-hidden="true">→</b></span></div>
+        </a>
+      </div>
+    </section>
+
+    <section id="company" aria-labelledby="about">
+      <canvas id="horizon" aria-hidden="true"></canvas>
+      <p class="tag">Company</p>
+      <h2 id="about">Deplar Industries</h2>
+      <p class="statement">A defense technology company founded in Ethiopia. We find the problem, fund our own development and build finished systems.</p>
+      <a class="more" href="company.html">About Deplar <span aria-hidden="true">→</span></a>
+    </section>
+  </main>
+<footer class="site-footer">
+    <nav class="sf-cols" aria-label="Footer">
+      <div><h2>Platforms</h2><a href="marbleos.html">MarbleOS</a><a href="sentry-tower.html">Sentry Tower</a></div>
+      <div><h2>Company</h2><a href="company.html">Mission</a><span>Newsroom</span><a href="company.html#contact">Work with us</a></div>
+      <div><h2>Location</h2><span>Ethiopia</span></div>
+      <div class="sf-end"><h2>Contact</h2><a href="mailto:contact@deplarindustries.com">Book a meeting</a></div>
+    </nav>
+    <a class="sf-mark" href="index.html" aria-label="Deplar home"><img src="mark.svg" width="40" height="37" alt=""><span>Deplar</span></a>
+    <div class="sf-base"><span>© 2026 Deplar Industries</span><span>Defending Africa</span></div>
+  </footer>
+</body>
+</html>

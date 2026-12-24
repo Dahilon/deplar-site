@@ -1,0 +1,403 @@
+{
+ "note": "mm and degrees, world axes, mast extended. Modelled.",
+ "static": [
+  "Base",
+  "Earth rods",
+  "Braces",
+  "Weight feet",
+  "Weight boxes",
+  "Top locks, 4 per foot",
+  "Mast fixed",
+  "Electronics box",
+  "Solar frame",
+  "Solar struts",
+  "Cables"
+ ],
+ "rides_on_section_3": [
+  "Head",
+  "Siren, strobe and horn",
+  "Cables head",
+  "Dome 1",
+  "Dome 2"
+ ],
+ "joints": [
+  {
+   "name": "Mast section 2",
+   "moves": "Mast section 2",
+   "carried_by": "Mast fixed",
+   "kind": "slide",
+   "point": [
+    0,
+    0,
+    3355
+   ],
+   "direction": [
+    0,
+    0,
+    1
+   ],
+   "range": [
+    -1380.0,
+    0
+   ],
+   "source": "build_rapid.py, retracted minus extended"
+  },
+  {
+   "name": "Mast section 3",
+   "moves": "Mast section 3",
+   "carried_by": "Mast fixed",
+   "kind": "slide",
+   "point": [
+    0,
+    0,
+    4955
+   ],
+   "direction": [
+    0,
+    0,
+    1
+   ],
+   "range": [
+    -2455.0,
+    0
+   ],
+   "source": "build_rapid.py, retracted minus extended"
+  },
+  {
+   "name": "Cable sheave",
+   "moves": "Loop sheave",
+   "carried_by": "Mast fixed",
+   "kind": "slide",
+   "point": [
+    0,
+    0,
+    1755.0
+   ],
+   "direction": [
+    0,
+    0,
+    1
+   ],
+   "range": [
+    -1227.5,
+    0
+   ],
+   "source": "build_rapid.py, moves half as far as section 3"
+  },
+  {
+   "name": "Leg 1 slide",
+   "moves": "Leg 1",
+   "carried_by": "Base",
+   "kind": "slide",
+   "point": [
+    325.2691193458119,
+    325.2691193458118,
+    220.9
+   ],
+   "direction": [
+    0.7071067811865476,
+    0.7071067811865475,
+    0.0
+   ],
+   "range": [
+    0,
+    230.0
+   ],
+   "source": "ESTIMATE, open item O-07"
+  },
+  {
+   "name": "Leg 1 fold",
+   "moves": "Leg 1",
+   "carried_by": "Base",
+   "kind": "turn",
+   "point": [
+    325.2691193458119,
+    325.2691193458118,
+    220.9
+   ],
+   "direction": [
+    0.7071067811865475,
+    -0.7071067811865476,
+    0.0
+   ],
+   "range": [
+    0,
+    90.0
+   ],
+   "source": "ESTIMATE, open item O-07"
+  },
+  {
+   "name": "Leg 2 slide",
+   "moves": "Leg 2",
+   "carried_by": "Base",
+   "kind": "slide",
+   "point": [
+    -325.2691193458118,
+    325.2691193458119,
+    220.9
+   ],
+   "direction": [
+    -0.7071067811865475,
+    0.7071067811865476,
+    0.0
+   ],
+   "range": [
+    0,
+    230.0
+   ],
+   "source": "ESTIMATE, open item O-07"
+  },
+  {
+   "name": "Leg 2 fold",
+   "moves": "Leg 2",
+   "carried_by": "Base",
+   "kind": "turn",
+   "point": [
+    -325.2691193458118,
+    325.2691193458119,
+    220.9
+   ],
+   "direction": [
+    0.7071067811865476,
+    0.7071067811865475,
+    0.0
+   ],
+   "range": [
+    0,
+    90.0
+   ],
+   "source": "ESTIMATE, open item O-07"
+  },
+  {
+   "name": "Leg 3 slide",
+   "moves": "Leg 3",
+   "carried_by": "Base",
+   "kind": "slide",
+   "point": [
+    -325.26911934581193,
+    -325.2691193458118,
+    220.9
+   ],
+   "direction": [
+    -0.7071067811865477,
+    -0.7071067811865475,
+    0.0
+   ],
+   "range": [
+    0,
+    230.0
+   ],
+   "source": "ESTIMATE, open item O-07"
+  },
+  {
+   "name": "Leg 3 fold",
+   "moves": "Leg 3",
+   "carried_by": "Base",
+   "kind": "turn",
+   "point": [
+    -325.26911934581193,
+    -325.2691193458118,
+    220.9
+   ],
+   "direction": [
+    -0.7071067811865475,
+    0.7071067811865477,
+    0.0
+   ],
+   "range": [
+    0,
+    90.0
+   ],
+   "source": "ESTIMATE, open item O-07"
+  },
+  {
+   "name": "Leg 4 slide",
+   "moves": "Leg 4",
+   "carried_by": "Base",
+   "kind": "slide",
+   "point": [
+    325.26911934581176,
+    -325.26911934581193,
+    220.9
+   ],
+   "direction": [
+    0.7071067811865474,
+    -0.7071067811865477,
+    0.0
+   ],
+   "range": [
+    0,
+    230.0
+   ],
+   "source": "ESTIMATE, open item O-07"
+  },
+  {
+   "name": "Leg 4 fold",
+   "moves": "Leg 4",
+   "carried_by": "Base",
+   "kind": "turn",
+   "point": [
+    325.26911934581176,
+    -325.26911934581193,
+    220.9
+   ],
+   "direction": [
+    -0.7071067811865477,
+    -0.7071067811865474,
+    0.0
+   ],
+   "range": [
+    0,
+    90.0
+   ],
+   "source": "ESTIMATE, open item O-07"
+  },
+  {
+   "name": "Dome 1 pan",
+   "moves": "Dome 1 pan",
+   "carried_by": "Dome 1",
+   "kind": "turn",
+   "point": [
+    159.0990257669732,
+    159.09902576697317,
+    7161.5
+   ],
+   "direction": [
+    0,
+    0,
+    1
+   ],
+   "range": [
+    0,
+    360
+   ],
+   "source": "axis through the lens centre, build_rapid.py"
+  },
+  {
+   "name": "Dome 1 tilt",
+   "moves": "Dome 1 tilt",
+   "carried_by": "Dome 1 pan",
+   "kind": "turn",
+   "point": [
+    159.0990257669732,
+    159.09902576697317,
+    7161.5
+   ],
+   "direction": [
+    -0.7071067811865475,
+    0.7071067811865476,
+    0.0
+   ],
+   "range": [
+    -10.0,
+    90.0
+   ],
+   "source": "axis through the lens centre, build_rapid.py; range ESTIMATE; + = looks down"
+  },
+  {
+   "name": "Dome 2 pan",
+   "moves": "Dome 2 pan",
+   "carried_by": "Dome 2",
+   "kind": "turn",
+   "point": [
+    -159.09902576697323,
+    -159.09902576697317,
+    7161.5
+   ],
+   "direction": [
+    0,
+    0,
+    1
+   ],
+   "range": [
+    0,
+    360
+   ],
+   "source": "axis through the lens centre, build_rapid.py"
+  },
+  {
+   "name": "Dome 2 tilt",
+   "moves": "Dome 2 tilt",
+   "carried_by": "Dome 2 pan",
+   "kind": "turn",
+   "point": [
+    -159.09902576697323,
+    -159.09902576697317,
+    7161.5
+   ],
+   "direction": [
+    0.7071067811865475,
+    -0.7071067811865477,
+    0.0
+   ],
+   "range": [
+    -10.0,
+    90.0
+   ],
+   "source": "axis through the lens centre, build_rapid.py; range ESTIMATE; + = looks down"
+  },
+  {
+   "name": "Box door",
+   "moves": "Box door",
+   "carried_by": "Electronics box",
+   "kind": "turn",
+   "point": [
+    -500.84999999999997,
+    266.00000000000006,
+    3085.0
+   ],
+   "direction": [
+    0,
+    0,
+    -1
+   ],
+   "range": [
+    0,
+    110
+   ],
+   "source": "hinge axis from build_rapid.py; opening angle ESTIMATE; + = opens outward (checked: the door clears the box at every angle)"
+  },
+  {
+   "name": "Solar wing 1",
+   "moves": "Solar wing 1",
+   "carried_by": "Solar frame",
+   "kind": "turn",
+   "point": [
+    0,
+    -127.55361711968179,
+    3777.8382401181952
+   ],
+   "direction": [
+    -1,
+    0,
+    0
+   ],
+   "range": [
+    0,
+    20.0
+   ],
+   "source": "ESTIMATE: hinge at the top inner edge of the rail root; struts come off first; + = folds up beside the mast (down is blocked by the head frame the rails sit on)"
+  },
+  {
+   "name": "Solar wing 2",
+   "moves": "Solar wing 2",
+   "carried_by": "Solar frame",
+   "kind": "turn",
+   "point": [
+    0,
+    113.66176288031822,
+    3763.9463801181955
+   ],
+   "direction": [
+    1,
+    0,
+    0
+   ],
+   "range": [
+    0,
+    20.0
+   ],
+   "source": "ESTIMATE: hinge at the top inner edge of the rail root; struts come off first; + = folds up beside the mast (down is blocked by the head frame the rails sit on)"
+  }
+ ]
+}

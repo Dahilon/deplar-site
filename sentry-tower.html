@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#000000">
+<title>Sentry Tower — Deplar Industries</title>
+<meta name="description" content="Sentry Tower by Deplar Industries: solar-powered, AI-driven security for mines, power plants and critical infrastructure in Africa. Explore it in 3D.">
+<link rel="icon" href="mark.svg" type="image/svg+xml">
+<link rel="preload" href="media/tower-wide.webp" as="image" media="(min-width: 761px)">
+<link rel="preload" href="media/tower-mobile.webp" as="image" media="(max-width: 760px)">
+<link rel="preload" href="3d/tower.glb" as="fetch" crossorigin="anonymous">
+<script type="importmap">
+{ "imports": { "three": "./vendor/three/three.module.js", "three/addons/": "./vendor/three/addons/" } }
+</script>
+<link rel="modulepreload" href="vendor/three/three.core.js">
+<link rel="modulepreload" href="vendor/three/three.module.js">
+<link rel="modulepreload" href="vendor/three/addons/loaders/GLTFLoader.js">
+<link rel="modulepreload" href="vendor/three/addons/libs/meshopt_decoder.module.js">
+<link rel="stylesheet" href="header.css">
+<link rel="stylesheet" href="sentry-tower.css">
+</head>
+<body class="loading">
+<div id="loader" aria-live="polite"><div class="bar"><i></i></div><span>Loading 3D model</span></div>
+
+<header class="site-header">
+  <a class="brand" href="index.html" aria-label="Deplar home"><img src="mark.svg" width="40" height="37" alt=""><span>DEPLAR</span></a>
+  <nav class="site-nav" aria-label="Main navigation">
+    <a href="sentry-tower.html" aria-current="page">Sentry Tower</a>
+    <a href="marbleos.html">MarbleOS</a>
+    <a href="company.html">Company</a>
+  </nav>
+  <a class="meeting-link" href="mailto:contact@deplarindustries.com">Book a meeting</a>
+</header>
+
+<section class="hero chapter-anchor" data-chapter="hero" aria-label="Sentry Tower">
+  <p class="corner tl">Persistent Watch<br>[Sensor]</p>
+  <p class="corner tr">3D<br>Interact</p>
+  <h1 class="giant">SENTRY TOWER</h1>
+</section>
+<div class="hero-cta"><div class="cta"><button class="launch" data-launch>Launch Interactive View</button></div></div>
+
+<picture class="poster" aria-hidden="true"><source media="(max-width: 760px)" srcset="media/tower-mobile.webp"><img src="media/tower-wide.webp" alt="" width="2880" height="1800" fetchpriority="high"></picture>
+<canvas id="stage" aria-label="3D model of the Sentry Tower"></canvas>
+<div id="rings"></div>
+
+<main id="story">
+  <section class="chapter right" data-chapter="sensors">
+    <div class="card">
+      <p class="num">Persistent Watch <span>[Sensor]</span></p>
+      <h2>Sentry Tower</h2>
+      <p>Sentry Tower uses onboard AI with thermal and day cameras to detect, classify and track people and vehicles around a site. It works alone, day and night, and sends your team only what matters.</p>
+      <dl class="stats three">
+        <div><dt>1 km</dt><dd>Person detection range</dd></div>
+        <div><dt>3 km</dt><dd>Vehicle detection range</dd></div>
+        <div><dt>7.2 m</dt><dd>Camera height</dd></div>
+      </dl>
+    </div>
+  </section>
+  <section class="chapter left" data-chapter="deter">
+    <div class="card">
+      <p class="num">01 <span>/ 04</span></p>
+      <h2>Active Deterrence</h2>
+      <p>Light, siren and live voice turn an intruder away before a guard has to. Your team speaks through the tower from anywhere. Nobody is harmed, and every warning is recorded.</p>
+    </div>
+  </section>
+  <section class="chapter right" data-chapter="mast">
+    <div class="card">
+      <p class="num">02 <span>/ 04</span></p>
+      <h2>Elevated Coverage</h2>
+      <p>Two cameras, seven metres up, cover the full circle. They see over fences, stockpiles and terrain that hide a threat from a patrol on the ground.</p>
+      <dl class="stats">
+        <div><dt>360°</dt><dd>Pan, tilt and 35× zoom</dd></div>
+        <div><dt>4.4 × 4.4 m</dt><dd>Footprint</dd></div>
+      </dl>
+    </div>
+  </section>
+  <section class="chapter left" data-chapter="power">
+    <div class="card">
+      <p class="num">03 <span>/ 04</span></p>
+      <h2>Infrastructure Free</h2>
+      <p>Built for remote sites with no grid power, no fibre and no paved road. Solar and battery run it around the clock, and the AI runs on the tower itself, so it keeps detecting when the network drops.</p>
+    </div>
+  </section>
+  <section class="chapter right" data-chapter="base">
+    <div class="card">
+      <p class="num">04 <span>/ 04</span></p>
+      <h2>Deployed in Hours</h2>
+      <p>Arrives on one truck and stands on its own weighted base. No digging and no concrete. Designed to be up and online in about three hours, and to move when your operation does.</p>
+    </div>
+  </section>
+  <section class="chapter outro" data-chapter="outro">
+    <div class="outro-pin">
+    <div class="card spec-card">
+      <p class="spec-title">Sentry Tower <span>Specifications</span></p>
+      <dl class="spec-rows">
+        <div><dt>Detection</dt><dd>People and vehicles at long range</dd></div>
+        <div><dt>Cameras</dt><dd>Dual day and thermal</dd></div>
+        <div><dt>Coverage</dt><dd>Full 360°, pan, tilt and zoom</dd></div>
+        <div><dt>Mast</dt><dd>Elevated, telescoping</dd></div>
+        <div><dt>Deterrence</dt><dd>Light, siren and live voice</dd></div>
+        <div><dt>Power</dt><dd>Solar and battery, no grid needed</dd></div>
+        <div><dt>Operation</dt><dd>24/7, works offline</dd></div>
+        <div><dt>Set-up</dt><dd>Hours, no concrete</dd></div>
+        <div><dt>Transport</dt><dd>One truck</dd></div>
+        <div><dt>Weather</dt><dd>Built for high wind</dd></div>
+      </dl>
+    </div>
+    <div class="card center">
+      <h2>Protect what keeps the country running.</h2>
+      <div class="cta"><button class="launch" data-launch>Launch Interactive View</button></div>
+    </div>
+    </div>
+  </section>
+</main>
+<!-- Use-case photos: Unsplash License (free for commercial use). Matthew de Livera (mine), hector espinoza (substation), Mike Benna (pipeline), Troy Mortier (construction), Johan Putter (tanks). -->
+<section class="uses" aria-labelledby="uses-title">
+ <div class="uses-pin">
+  <div class="uses-bar"><span>Use cases</span></div>
+  <div class="uses-grid">
+    <h2 id="uses-title">Sentry Tower for<br>commercial operations</h2>
+    <ul class="use-list">
+        <li class="use open">
+          <button class="use-head" aria-expanded="true">Mines</button>
+          <div class="use-body">
+            <div class="use-text"><p>Watch pits, gold rooms, fuel stores and the fence line from one mast. Alerts reach your security team the moment someone crosses, day or night.</p><a class="talk" href="company.html#contact">Talk to us</a></div>
+            <img src="media/use-mine.webp" alt="Open-pit mine with terraced walls." width="960" height="720" loading="lazy">
+          </div>
+        </li>
+        <li class="use">
+          <button class="use-head" aria-expanded="false">Power plants and substations</button>
+          <div class="use-body">
+            <div class="use-text"><p>Guard switchyards and cable routes against theft and intrusion, with no power or data lines to run out to the site.</p><a class="talk" href="company.html#contact">Talk to us</a></div>
+            <img src="media/use-power.webp" alt="Electrical substation in dry hills." width="960" height="720" loading="lazy">
+          </div>
+        </li>
+        <li class="use">
+          <button class="use-head" aria-expanded="false">Pipelines and pumping stations</button>
+          <div class="use-body">
+            <div class="use-text"><p>Put eyes on remote stretches and pumping stations, and catch tampering before it turns into a spill or a shutdown.</p><a class="talk" href="company.html#contact">Talk to us</a></div>
+            <img src="media/use-pipeline.webp" alt="Overland pipeline crossing open country." width="960" height="720" loading="lazy">
+          </div>
+        </li>
+        <li class="use">
+          <button class="use-head" aria-expanded="false">Construction and project sites</button>
+          <div class="use-body">
+            <div class="use-text"><p>Protect machines, fuel and materials on sites that change week to week. When the work moves, the tower moves with it.</p><a class="talk" href="company.html#contact">Talk to us</a></div>
+            <img src="media/use-construction.webp" alt="Excavator loading a dump truck on a construction site." width="960" height="720" loading="lazy">
+          </div>
+        </li>
+        <li class="use">
+          <button class="use-head" aria-expanded="false">Remote camps and depots</button>
+          <div class="use-body">
+            <div class="use-text"><p>Give your team eyes on temporary camps, yards and stores, and keep watching as they move or grow.</p><a class="talk" href="company.html#contact">Talk to us</a></div>
+            <img src="media/use-depot.webp" alt="Fuel storage tanks at a depot." width="960" height="720" loading="lazy">
+          </div>
+        </li>
+    </ul>
+  </div>
+ </div>
+</section>
+
+<footer class="site-footer">
+    <nav class="sf-cols" aria-label="Footer">
+      <div><h2>Platforms</h2><a href="marbleos.html">MarbleOS</a><a href="sentry-tower.html">Sentry Tower</a></div>
+      <div><h2>Company</h2><a href="company.html">Mission</a><span>Newsroom</span><a href="company.html#contact">Work with us</a></div>
+      <div><h2>Location</h2><span>Ethiopia</span></div>
+      <div class="sf-end"><h2>Contact</h2><a href="mailto:contact@deplarindustries.com">Book a meeting</a></div>
+    </nav>
+    <a class="sf-mark" href="index.html" aria-label="Deplar home"><img src="mark.svg" width="40" height="37" alt=""><span>Deplar</span></a>
+    <div class="sf-base"><span>© 2026 Deplar Industries</span><span>Defending Africa</span></div>
+  </footer>
+
+<div id="ix" hidden>
+  <button id="ix-close" class="round" aria-label="Close interactive view">✕</button>
+  <aside class="panel">
+    <h2 class="ptitle">Sentry Tower:<br>Remote Site Security</h2>
+    <ol id="acc"></ol>
+  </aside>
+  <span class="ix-mark"><img src="mark.svg" width="30" height="28" alt="">DEPLAR</span>
+  <div class="arrows">
+    <button class="round line" id="prev" aria-label="Previous feature">←</button>
+    <button class="round line" id="next" aria-label="Next feature">→</button>
+  </div>
+  <p class="ix-hint">Drag to turn · pinch or scroll to zoom</p>
+</div>
+
+<script type="module" src="sentry-tower.js"></script>
+</body>
+</html>
